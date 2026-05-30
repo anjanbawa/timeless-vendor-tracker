@@ -1,6 +1,6 @@
 # Project Cost & Vendor Tracking Automation
 
-**The Timeless Pictures — Jamshedpur, India**
+**The Timeless Pictures - Jamshedpur, India**
 *Operational automation for a boutique photography & cinematography studio*
 
 ---
