@@ -7,7 +7,7 @@
 
 ## Overview
 
-Managing multiple vendors of album printers, frame makers, digital print shops, across 14 active client projects creates a real tracking problem: which vendors are cost-efficient, which projects are over budget, and where are payments still pending?
+Managing multiple vendors of album printers, frame makers, digital print shops, across 14 active client projects creates a real tracking problem: which vendors are cost-efficient, which projects are over budget, and where are payments still pending.
 
 This script automates the entire vendor management workflow in one run:
 
